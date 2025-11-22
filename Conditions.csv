@@ -1,0 +1,5 @@
+image_file,global_letter,local_letter,congruency
+H_of_H,H,H,Congruent
+H_of_S,H,S,Incongruent
+S_of_S,S,S,Congruent
+S_of_H,S,H,Incongruent
